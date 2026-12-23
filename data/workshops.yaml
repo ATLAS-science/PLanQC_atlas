@@ -1,0 +1,20 @@
+# All PLanQC workshops. host = the bigger conference it was held together with: pldi = PLDI (ACM SIGPLAN Conference on Programming Language Design and Implementation), popl = POPL (ACM SIGPLAN Symposium on Principles of Programming Languages), icfp = ICFP (ACM SIGPLAN International Conference on Functional Programming).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2020, dates: "January 19, 2020", place: "New Orleans, LA, USA", web: "https://popl20.sigplan.org/home/planqc-2020", program: "planqc2020.txt", checked: true, host: popl}   # 1st PLanQC
+- {n: 2, year: 2021, dates: "June 22, 2021", place: "Montreal, Canada (held online)", web: "https://pldi21.sigplan.org/home/planqc-2021", program: "planqc2021.txt", checked: true, host: pldi}   # own number not known: PLanQC
+- {n: 3, year: 2022, dates: "September 15, 2022", place: "Ljubljana, Slovenia", web: "https://icfp22.sigplan.org/home/planqc-2022", program: "planqc2022.txt", checked: true, host: icfp}   # own number not known: PLanQC
+- {n: 4, year: 2024, dates: "January 20, 2024", place: "London, UK", web: "https://popl24.sigplan.org/home/planqc-2024", program: "planqc2024.txt", checked: true, host: popl}   # own number not known: PLanQC
+- {n: 5, year: 2025, dates: "January 25, 2025", place: "Denver, CO, USA", web: "https://popl25.sigplan.org/home/planqc-2025", program: "planqc2025.txt", checked: true, host: popl}   # own number not known: PLanQC
+- {n: 6, year: 2026, dates: "January 12, 2026", place: "Rennes, France", web: "https://popl26.sigplan.org/home/planqc-2026", program: "planqc2026.txt", checked: true, host: popl}   # own number not known: PLanQC

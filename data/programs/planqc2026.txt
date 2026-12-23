@@ -1,0 +1,32 @@
+# PLanQC 2026, held with POPL 2026
+# source: https://popl26.sigplan.org/home/planqc-2026 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Matthew Amy {Matthew Amy Dblpbbgxdaeg} [organizer]; Ross Duncan {Ross Duncan Dblpihxbdfj} [organizer]; Robert Rand {Robert Rand Dblpffxbadfj} [organizer]; Mathys Rennela {Mathys Rennela Dblpbfdxdbbh} [organizer]; Vladimir Zamdzhiev {Vladimir Zamdzhiev Dblpbeexhegh} [organizer]
+@session Programme | 
+@keynote Democratizing quantum formal verification: the path-sum way | Christophe Chareton {Christophe Chareton Dblpaexbaehj}
+@talk Traq: Estimating the Quantum Cost of Classical Programs | Anurudh Peduri {Anurudh Peduri Dblpdabxicgj}; Jam Kabeer Ali Khan {Jam Kabeer Ali Khan Dblpecaxdcac}; Gilles Barthe {Gilles Barthe Dblpbxgbarthe}; Michael Walter {Michael Walter Dblpggxcciiyf}
+@talk Programming Abstractions for Quantum Linear Algebra | Charles Yuan {Charles Yuan Dblpdadxbbac}
+@talk Verifying Repeat-Until-Success Circuits with AutoQ | Jyun-Ao Lin {Jyun-Ao Lin Dblpddixhcad}; Yu-Fang Chen {Yu-Fang Chen Dblphgxbiif}; Jakub Havlík; Ondřej Lengál {Ondřej Lengál Dblpehxhgeg}; Fang-Yi Lo {Fang-Yi Lo Dblpceexejeg}; Wei-Lun Tsai {Wei-Lun Tsai Dblphexfeji}
+@talk VC-Qiskit: Automated-Interactive Verification of Qiskit Passes with Minimal Intrusion | Xiaoquan Xu {Xiaoquan Xu Dblpbbgxifga}; Li Zhou {Li Zhou Dblpfexeaybd}; Mingsheng Ying {Mingsheng Ying Dblpbdxgfcf}
+@talk One rig to control them all | Chris Heunen {Chris Heunen Dblpedxfggg}; Robin Kaarsgaard {Robin Kaarsgaard Dblpbgdxjiji}; Louis Lemonnier {Louis Lemonnier Dblpdabxjagc}
+@talk Quantum Coherence Spaces Revisited: A von Neumann (Co)Algebraic Approach | Thea Li {Thea Li Dblpdjbxgjfj}; Vladimir Zamdzhiev {Vladimir Zamdzhiev Dblpbeexhegh}
+@talk A Graded Modal Type Theory for Pulse Schedules | Robin Adams {Robin Adams Dblpajxgccyb}; Jean-Philippe Bernardy {Jean-Philippe Bernardy Dblpehxjcj}; Lorenzo Perticone {Lorenzo Perticone Dblpdeexcaej}; Jeremy Pope {Jeremy Pope Dblpccdxecci}
+@talk Efficient Parallel Compilation and Profiling of Quantum Circuits at Large Scales | Jane Moore {Jane Moore Dblpddjxjfhd}; Michael Hart {Michael Hart Dblpefxgeda}; John McAllister {John McAllister Dblpfixebce}
+@talk A Unified Assertion-Based Framework for Classical-Quantum Program Verification | Yingte Xu {Yingte Xu Dblpdeaxeccg}
+@talk A Pulse-Level DSL for Real-Time Quantum Control with Hardware Compilation and Emulation | Yu-Hsuan Wu {Yu-Hsuan Wu Dblpbbgxdegd}; Yue Shi; Junyi Liu {Junyi Liu Dblpbccxhdheyc}; Yuxiang Peng {Yuxiang Peng Dblpbgdxgaeiye}
+@talk Quantum Assertion Testing Without Mid-Circuit Measurement: Strategies and Lower Bounds | Shengyuan Yang {Shengyuan Yang Dblpbdxfidj}; Charles Yuan {Charles Yuan Dblpdadxbbac}
+@talk Compiling Quantum Lambda-Terms into Circuits via the Geometry of Interaction | Kostia Chardonnet {Kostia Chardonnet Dblpchaxgadc}; Ugo Dal Lago {Ugo Dal Lago Dblpeexdbaf}; Naohiko Hoshino {Naohiko Hoshino Dblpgbxfgci}; Paolo Pistone {Paolo Pistone Dblpbehxfbhh}
+@talk Towards a Hierarchical Quantum Circuit Language | William Schober; Scott Wesley {Scott Wesley Dblpcjhxfgae}
+@talk Denotational semantics for stabiliser quantum programs | Robert I. Booth {Robert I. Booth Dblpdcixbgce}; Cole Comfort {Cole Comfort Dblpcadxihgc}
+@poster Embedding a Type-safe Quantum-Lambda Calculus in Haskell | Jessica Foster {Jessica Foster Dblpeecxfcjb}; Nicola Assolini {Nicola Assolini Dblpdagxfjff}; Samantha Frohlich {Samantha Frohlich Dblpdahxciee}; Meng Wang {Meng Wang Dblpjdxghgfyc}
+@poster Strictness by Rewrite: Formalising Bipermutative Categories and Quantum Program Semantics in Agda | Malin Altenmüller {Malin Altenmüller Dblpddbxdfih}; Robin Kaarsgaard {Robin Kaarsgaard Dblpbgdxjiji}
+@poster QUAPLA: a Library for Exact Linear Algebra on Quantum Computers | Ulysse Dupont-Latapie; Ludovic Perret {Ludovic Perret Dblpecxddfb}
+@poster Graphix: An Open-Source Compiler and Simulator for Measurement-Based Quantum Computation | Maxime Garnier {Maxime Garnier Dblpdbaxacfh}; Emlyn Graham {Emlyn Graham Dblpeejxhiih}; Thierry Martinez {Thierry Martinez Dblpcfxbehb}; Mateo Uldemolins
+@poster Towards a New Logic for Higher Order Quantum Computation | Julien Lamiroy {Julien Lamiroy Dblpeegxieeb}
+@poster The MBQCert Project | Maxime Garnier {Maxime Garnier Dblpdbaxacfh}; Emlyn Graham {Emlyn Graham Dblpeejxhiih}; Thierry Martinez {Thierry Martinez Dblpcfxbehb}; Mateo Uldemolins
+@poster Resource-Aware Hybrid Quantum Programming with General Recursion and Quantum Control | Kostia Chardonnet {Kostia Chardonnet Dblpchaxgadc}; Emmanuel Hainry {Emmanuel Hainry Dblpiaxbe}; Romain Péchoux {Romain Péchoux Dblpajxejfb}; Thomas Vinet {Thomas Vinet Dblpecaxcdei}
+@poster Towards a Non-linear Quantum Lambda Calculus | Rikiya Kashiwagi; Atsushi Igarashi {Atsushi Igarashi Dblpdexfij}
+@poster Mutability in Quantum Programming Languages | Alex Rice {Alex Rice Dblpbfexdecc}
+@poster Functional Quantum Circuit Simulation with Tensor Term Rank Reduction | Fritz Henglein {Fritz Henglein Dblphxfritzhenglein}; Thobias Seth Larsen; Mads Rehof {Mads Rehof Dblpeaixdieb}; Sjúrður Skorheim

@@ -1,0 +1,22 @@
+# PLanQC 2020 (1st PLanQC), held with POPL 2020
+# source: https://popl20.sigplan.org/home/planqc-2020 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Programme | 
+@invited Quantum Computing for Programming Languages Researchers | Jennifer Paykin {Jennifer Paykin Dblpdjxjdhg}
+@invited Dependently Typed Quantum Programming in Proto-Quipper | Peter Selinger {Peter Selinger Dblpsxpeterselinger}
+@invited Q# - Going Beyond Quantum Circuits | Bettina Heim {Bettina Heim Dblpicxiadd}
+@invited Resource-Efficient Quantum Computing by Breaking Abstractions | Frederic T. Chong {Frederic T. Chong Dblpcxftchong}
+@talk Tuning up entanglement through the cloud using Qiskit-OpenPulse | Thomas Alexander {Thomas Alexander Dblpbjxgefi}; Naoki Kanazawa {Naoki Kanazawa Dblpccfxfchi}; Daniel Egger {Daniel Egger Dblpdddxeigb}; Ali Javadi-Abhari {Ali Javadi-Abhari Dblpbegxjfjf}; David C. McKay {David C. McKay Dblpcchxcehb}
+@talk Tracking Errors through Types in Quantum Programs | Kesha Hietala {Kesha Hietala Dblpcadxieba}; Robert Rand {Robert Rand Dblpffxbadfj}; Michael Hicks {Michael Hicks Dblphxmichaelwhicks}
+@talk Quantum CPOs | Andre Kornell {Andre Kornell Dblpccdxfiaf}; Bert Lindenhovius {Bert Lindenhovius Dblpbgbxjjae}; Michael W. Mislove {Michael W. Mislove Dblpmxmwmislove}
+@talk Runtime Analysis of Quantum Programs: A Formal Approach | Federico Olmedo {Federico Olmedo Dblphjxhdjh}; Alejandro Díaz-Caro {Alejandro Díaz-Caro Dblpigxeihb}
+@talk Qbricks: formal verification in quantum computing | Christophe Chareton {Christophe Chareton Dblpaexbaehj}; Sébastien Bardin {Sébastien Bardin Dblpbxsebastienbardin}; François Bobot {François Bobot Dblpgcxbacfh}; Valentin Perrelle {Valentin Perrelle Dblpfdxhhda}; Benoît Valiron {Benoît Valiron Dblpeixbeia}
+@talk A Verified Optimizer for Quantum Circuits | Kesha Hietala {Kesha Hietala Dblpcadxieba}; Robert Rand {Robert Rand Dblpffxbadfj}; Shih-Han Hung {Shih-Han Hung Dblpbgixiibi}; Xiaodi Wu {Xiaodi Wu Dblpggxiadhyb}; Michael Hicks {Michael Hicks Dblphxmichaelwhicks}
+@talk Optimal Two-Qubit Circuits for Universal Fault-Tolerant Quantum Computation | Andrew N. Glaudell {Andrew N. Glaudell Dblpcjgxggji}; Neil J. Ross {Neil J. Ross Dblpjaxdhcd}; Jacob M. Taylor {Jacob M. Taylor Dblpjbxfdac}
+@talk Context-Sensitive and Duration-Aware Qubit Mapping for Various NISQ Devices | Yu Zhang {Yu Zhang Dblpfaxghbyig}; Haowei Deng {Haowei Deng Dblpcdjxgeid}; Quanxi Li {Quanxi Li Dblpbgxecij}
+@talk Quingo: A Domain Specific Language for Quantum Computing with NISQ Features | Xiang Fu {Xiang Fu Dblpjhxdheyd}; Jintao Yu; Xing Su {Xing Su Dblphgxiafgye}; Hanru Jiang {Hanru Jiang Dblpcchxifad}; Hua Wu; Dong Chen {Dong Chen Dblpeexddhbybf}; Fucheng Cheng {Fucheng Cheng Dblpbggxijdb}; Xi Deng {Xi Deng Dblpbfxegga}; Jinrong Zhang; Lei Jin {Lei Jin Dblpfjxddejyc}; Yihang Yang {Yihang Yang Dblpbjexecfi}; Le Xu {Le Xu Dblpcgxgci}; Chunchao Hu {Chunchao Hu Dblpcgfxfacb}; Anqi Huang; Guangyao Huang; Xiaogang Qiang {Xiaogang Qiang Dblpbfbxidef}; Mingtang Deng {Mingtang Deng Dblpcffxhiga}; Ping Xu; Wanwei Liu; Yuxin Deng {Yuxin Deng Dblpcfxbbjhyb}; Junjie Wu {Junjie Wu Dblpdfxbbi}; Yuan Feng
+@talk Extending Modern C++ for Heterogeneous Quantum-Classical Computing | Alexander McCaskey; Tiffany Mintz; Eugene Dumitrescu {Eugene Dumitrescu Dblpeeixebcf}; Sarah Powers {Sarah Powers Dblpbdhxafbb}; Shirley Moore {Shirley Moore Dblpcbxeggb}; Pavel Lougovski {Pavel Lougovski Dblpceixhefi}
+@talk Formalization of a Programming Language for Quantum Circuits with Measurement and Classical Control | Dongho Lee {Dongho Lee Dblpehxcjdc}; Sébastien Bardin {Sébastien Bardin Dblpbxsebastienbardin}; Valentin Perrelle {Valentin Perrelle Dblpfdxhhda}; Benoît Valiron {Benoît Valiron Dblpeixbeia}
+@talk Automated distribution of quantum circuits via hypergraph partitioning | Pablo Andres-Martinez {Pablo Andres-Martinez Dblpdccxdgij}; Chris Heunen {Chris Heunen Dblpedxfggg}
+@talk Verified translation between low-level quantum languages | Kartik Singhal; Robert Rand {Robert Rand Dblpffxbadfj}; Michael Hicks {Michael Hicks Dblphxmichaelwhicks}

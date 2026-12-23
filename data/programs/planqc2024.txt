@@ -1,0 +1,21 @@
+# PLanQC 2024, held with POPL 2024
+# source: https://popl24.sigplan.org/home/planqc-2024 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Mathys Rennela {Mathys Rennela Dblpbfdxdbbh} [organizer]; Matthew Amy {Matthew Amy Dblpbbgxdaeg} [organizer]; Ross Duncan {Ross Duncan Dblpihxbdfj} [organizer]; Robert Rand {Robert Rand Dblpffxbadfj} [organizer]; Neil J. Ross {Neil J. Ross Dblpjaxdhcd} [organizer]
+@session Programme | 
+@keynote Monoidal Adventures | Conor McBride {Conor McBride Dblpdexgged}
+@talk Introducing BRAT | Ross Duncan {Ross Duncan Dblpihxbdfj}; Mark Koch {Mark Koch Dblpdbaxjfjc}; Alan Lawrence {Alan Lawrence Dblpcjcxdiic}; Conor McBride {Conor McBride Dblpdexgged}; Craig Roy {Craig Roy Dblpebjxifhh}
+@talk Circuit Width Estimation via Effect Typing and Linear Dependency (Extended Abstract) | Andrea Colledan {Andrea Colledan Dblpcjcxdijf}; Ugo Dal Lago {Ugo Dal Lago Dblpeexdbaf}
+@talk Graphical Primitive Recursion For String Diagrams | Zhulien Zhelezchev; Aleks Kissinger {Aleks Kissinger Dblphcxhcga}
+@talk Optimal compilation of parametrised quantum circuits | John van de Wetering {John van de Wetering Dblpbifxafca}; Richie Yeung {Richie Yeung Dblpchjxdghi}; Tuomas Laakkonen {Tuomas Laakkonen Dblpddgxdgcd}; Aleks Kissinger {Aleks Kissinger Dblphcxhcga}
+@talk Polynomial-time Classical Simulation of Roetteler's Shifted Bent Function Algorithm | Lucas Stinchcombe {Lucas Stinchcombe Dblpcffxhhcf}; Matthew Amy {Matthew Amy Dblpbbgxdaeg}
+@talk Qadence: a differentiable interface for digital-analog programs | Dominik Seitz {Dominik Seitz Dblpbhaxbbee}; Niklas Heim {Niklas Heim Dblpceixhejc}; João P. Moutinho {João P. Moutinho Dblpdaixhbhe}; Roland Guichard {Roland Guichard Dblpcjhxhhci}; Vytautas Abramavicius {Vytautas Abramavicius Dblpdghxfiah}; Aleksander Wennersteen {Aleksander Wennersteen Dblpdghxfeie}; Gert-Jan Both {Gert-Jan Both Dblpchixddci}; Mario Dagrada {Mario Dagrada Dblpccexihgh}; Vincent E. Elfving {Vincent E. Elfving Dblpcgixgfjc}
+@talk A feasible and unitary programming language with quantum control | Alejandro Díaz-Caro {Alejandro Díaz-Caro Dblpigxeihb}; Emmanuel Hainry {Emmanuel Hainry Dblpiaxbe}; Romain Péchoux {Romain Péchoux Dblpajxejfb}; Mário Silva {Mário Silva Dblpjaxihheyb}
+@talk GUPPY: Pythonic Quantum-Classical Programming | Mark Koch {Mark Koch Dblpdbaxjfjc}; Alan Lawrence {Alan Lawrence Dblpcjcxdiic}; Kartik Singhal {Kartik Singhal Dblpdjcxfgch}; Seyon Sivarajah {Seyon Sivarajah Dblpcdgxgccg}; Ross Duncan {Ross Duncan Dblpihxbdfj}
+@talk Quantum and Classical Control (work-in-progress) | Kinnari Dave {Kinnari Dave Dblpdahxefag}; Louis Lemonnier {Louis Lemonnier Dblpdabxjagc}; Romain Péchoux {Romain Péchoux Dblpajxejfb}; Vladimir Zamdzhiev {Vladimir Zamdzhiev Dblpbeexhegh}
+@talk Effect Semantics for Quantum Protocols | Lorenzo Ceragioli {Lorenzo Ceragioli Dblpcdfxbffa}; Fabio Gadducci {Fabio Gadducci Dblpgxfabiogadducci}; Giuseppe Lomurno {Giuseppe Lomurno Dblpdgaxgbff}; Gabriele Tedeschi {Gabriele Tedeschi Dblpgfxbbcedyb}
+@talk QbC: Quantum Correctness by Construction | Anurudh Peduri {Anurudh Peduri Dblpdabxicgj}; Ina Schaefer {Ina Schaefer Dblpadxeeie}; Michael Walter {Michael Walter Dblpggxcciiyf}
+@talk Quantum Controlled Measurements via Program Transformation | Kengo Hirata {Kengo Hirata Dblpdjdxaffd}; Takeshi Tsukada {Takeshi Tsukada Dblpjhxhbic}
+@talk QGAT: A Generate-and-Test Paradigm for Quantum Circuits | Ulrik de Muelenaere

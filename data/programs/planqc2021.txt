@@ -1,0 +1,22 @@
+# PLanQC 2021, held with PLDI 2021
+# source: https://pldi21.sigplan.org/home/planqc-2021 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Matthew Amy {Matthew Amy Dblpbbgxdaeg} [organizer]; Ross Duncan {Ross Duncan Dblpihxbdfj} [organizer]; Robert Rand {Robert Rand Dblpffxbadfj} [organizer]
+@session Programme | 
+@invited From Verified Compilation to Shor's Algorithm | Michael Hicks {Michael Hicks Dblphxmichaelwhicks}
+@talk qKleene: Verification of Quantum RAM Made Easy | Giulia De Santis {Giulia De Santis Dblpbjcxfjab}; Roberto Giacobazzi {Roberto Giacobazzi Dblpgxrobertogiacobazzi}; Margherita Zorzi {Margherita Zorzi Dblpbcxebhh}
+@talk JKQ: JKU Tools for Quantum Computing | Robert Wille {Robert Wille Dblpjixbhee}; Stefan Hillmich {Stefan Hillmich Dblpbhjxcjdi}; Lukas Burgholzer {Lukas Burgholzer Dblpcebxedfc}
+@talk Open Quantum Assembly Language | Andrew Cross {Andrew Cross Dblpbbjxegad}; Ali Javadi-Abhari {Ali Javadi-Abhari Dblpbegxjfjf}; Thomas Alexander {Thomas Alexander Dblpbjxgefi}; Lev Bishop {Lev Bishop Dblpcchxdebi}; Colm A. Ryan {Colm A. Ryan Dblpcfgxejic}; Steven Heidel {Steven Heidel Dblpecfxcfbi}; Niel de Beaudrap {Niel de Beaudrap Dblpehxghci}; John Smolin; Jay M. Gambetta {Jay M. Gambetta Dblpbggxihfc}; Blake R. Johnson {Blake R. Johnson Dblpbjgxjaic}
+@talk Quantum and classical registers | Dominique Unruh {Dominique Unruh Dblpuxdominiqueunruh}
+@talk Addressable quantum gates | Pablo Arrighi {Pablo Arrighi Dblpebxcbga}; Marin Costes {Marin Costes Dblpcifxfjai}; Christopher Cedzich {Christopher Cedzich Dblpbiaxbehj}; Ulysse Remond {Ulysse Remond Dblpdacxaead}; Benoît Valiron {Benoît Valiron Dblpeixbeia}
+@invited Quantum compilation using the ZX-calculus | John van de Wetering {John van de Wetering Dblpbifxafca}
+@talk Quantum routing with fast reversals | Aniruddha Bapat {Aniruddha Bapat Dblpbffxebib}; Andrew M. Childs {Andrew M. Childs Dblpfhxgbfa}; Alexey V. Gorshkov {Alexey V. Gorshkov Dblpbiaxahja}; Sam King {Sam King Dblpcihxeife}; Eddie Schoute {Eddie Schoute Dblpbiixfiia}; Hrishee Shastri {Hrishee Shastri Dblpchbxajae}
+@talk Reducing the CNOT count for Clifford+T circuits on NISQ architectures | Vlad Gheorghiu {Vlad Gheorghiu Dblpbcjxbgeb}; Sarah Li {Sarah Li Dblpcbexhide}; Michele Mosca {Michele Mosca Dblpjfxcfeb}; Priyanka Mukhopadhyay {Priyanka Mukhopadhyay Dblpbeexhhjg}
+@talk Toward A Quantum Programming Language for Higher-Level Formal Verification | Finn Voichick {Finn Voichick Dblpcdjxjfba}; Michael Hicks {Michael Hicks Dblphxmichaelwhicks}
+@talk Toward a Type-Theoretic Interpretation of Q# and Statically Enforcing the No-Cloning Theorem | Kartik Singhal; Sarah Marshall {Sarah Marshall Dblpiexcdah}; Kesha Hietala {Kesha Hietala Dblpcadxieba}; Robert Rand {Robert Rand Dblpffxbadfj}
+@talk Extending Gottesman Types Beyond the Clifford Group | Robert Rand {Robert Rand Dblpffxbadfj}; Aarthi Sundaram {Aarthi Sundaram Dblpbeexcdae}; Kartik Singhal; Brad Lackey {Brad Lackey Dblpbiexabii}
+@invited Theory, Design, and Implementation of Projection-based Assertions for Quantum Debugging and Testing | Yufei Ding {Yufei Ding Dblpbchxjfjb}
+@talk Mitiq: a Python toolkit for quantum error mitigation | Ryan LaRose {Ryan LaRose Dblpcbdxhjif}; Andrea Mari {Andrea Mari Dblphaxbbji}; Sarah Kaiser {Sarah Kaiser Dblpbfgxaceb}; Peter J. Karalekas {Peter J. Karalekas Dblpcfgxfbaf}; Nathan Shammah {Nathan Shammah Dblpchexdajh}; William J. Zeng {William J. Zeng Dblpbifxaigi}
+@talk Expanding the VOQC Toolkit | Kesha Hietala {Kesha Hietala Dblpcadxieba}; Liyi Li {Liyi Li Dblpbecxbbdfyc}; Akshaj Gaur {Akshaj Gaur Dblpdfexjbee}; Aaron Green; Robert Rand {Robert Rand Dblpffxbadfj}; Xiaodi Wu {Xiaodi Wu Dblpggxiadhyb}; Michael Hicks {Michael Hicks Dblphxmichaelwhicks}

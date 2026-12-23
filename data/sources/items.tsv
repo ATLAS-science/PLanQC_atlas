@@ -1,0 +1,123 @@
+# One row per programme item of PLanQC. Read by tools/import_items.py.
+year	kind	title	people	source
+2020	session	Programme		https://popl20.sigplan.org/home/planqc-2020
+2020	invited	Quantum Computing for Programming Languages Researchers	Jennifer Paykin#39/9376	https://popl20.sigplan.org/home/planqc-2020
+2020	invited	Dependently Typed Quantum Programming in Proto-Quipper	Peter Selinger#s/PeterSelinger	https://popl20.sigplan.org/home/planqc-2020
+2020	invited	Q# - Going Beyond Quantum Circuits	Bettina Heim#82/8033	https://popl20.sigplan.org/home/planqc-2020
+2020	invited	Resource-Efficient Quantum Computing by Breaking Abstractions	Frederic T. Chong#c/FTChong	https://popl20.sigplan.org/home/planqc-2020
+2020	talk	Tuning up entanglement through the cloud using Qiskit-OpenPulse	Thomas Alexander#19/6458;Naoki Kanazawa#225/5278;Daniel Egger#333/4861;Ali Javadi-Abhari#146/9595;David C. McKay#227/2471	https://popl20.sigplan.org/home/planqc-2020
+2020	talk	Tracking Errors through Types in Quantum Programs	Kesha Hietala#203/8410;Robert Rand#55/10359;Michael Hicks#h/MichaelWHicks	https://popl20.sigplan.org/home/planqc-2020
+2020	talk	Quantum CPOs	Andre Kornell#223/5805;Bert Lindenhovius#161/9904;Michael W. Mislove#m/MWMislove	https://popl20.sigplan.org/home/planqc-2020
+2020	talk	Runtime Analysis of Quantum Programs: A Formal Approach	Federico Olmedo#79/7397;Alejandro Díaz-Caro#86/4871	https://popl20.sigplan.org/home/planqc-2020
+2020	talk	Qbricks: formal verification in quantum computing	Christophe Chareton#04/10479;Sébastien Bardin#b/SebastienBardin;François Bobot#62/10257;Valentin Perrelle#53/7730;Benoît Valiron#48/1480	https://popl20.sigplan.org/home/planqc-2020
+2020	talk	A Verified Optimizer for Quantum Circuits	Kesha Hietala#203/8410;Robert Rand#55/10359;Shih-Han Hung#168/8818;Xiaodi Wu#66/8037-1;Michael Hicks#h/MichaelWHicks	https://popl20.sigplan.org/home/planqc-2020
+2020	talk	Optimal Two-Qubit Circuits for Universal Fault-Tolerant Quantum Computation	Andrew N. Glaudell#296/6698;Neil J. Ross#90/3723;Jacob M. Taylor#91/5302	https://popl20.sigplan.org/home/planqc-2020
+2020	talk	Context-Sensitive and Duration-Aware Qubit Mapping for Various NISQ Devices	Yu Zhang#50/671-86;Haowei Deng#239/6483;Quanxi Li#16/4289	https://popl20.sigplan.org/home/planqc-2020
+2020	talk	Quingo: A Domain Specific Language for Quantum Computing with NISQ Features	Xiang Fu#97/374-3;Jintao Yu#;Xing Su#76/8056-4;Hanru Jiang#227/8503;Hua Wu#;Dong Chen#44/3371-15;Fucheng Cheng#166/8931;Xi Deng#15/4660;Jinrong Zhang#;Lei Jin#59/3349-2;Yihang Yang#194/4258;Le Xu#26/628;Chunchao Hu#265/5021;Anqi Huang#;Guangyao Huang#;Xiaogang Qiang#151/8345;Mingtang Deng#255/7860;Ping Xu#;Wanwei Liu#;Yuxin Deng#25/1197-1;Junjie Wu#35/118;Yuan Feng#	https://popl20.sigplan.org/home/planqc-2020
+2020	talk	Extending Modern C++ for Heterogeneous Quantum-Classical Computing	Alexander McCaskey#;Tiffany Mintz#;Eugene Dumitrescu#448/4125;Sarah Powers#137/0511;Shirley Moore#21/4661;Pavel Lougovski#248/7458	https://popl20.sigplan.org/home/planqc-2020
+2020	talk	Formalization of a Programming Language for Quantum Circuits with Measurement and Classical Control	Dongho Lee#47/2932;Sébastien Bardin#b/SebastienBardin;Valentin Perrelle#53/7730;Benoît Valiron#48/1480	https://popl20.sigplan.org/home/planqc-2020
+2020	talk	Automated distribution of quantum circuits via hypergraph partitioning	Pablo Andres-Martinez#322/3689;Chris Heunen#43/5666	https://popl20.sigplan.org/home/planqc-2020
+2020	talk	Verified translation between low-level quantum languages	Kartik Singhal#;Robert Rand#55/10359;Michael Hicks#h/MichaelWHicks	https://popl20.sigplan.org/home/planqc-2020
+2021	session	Organizers		https://pldi21.sigplan.org/home/planqc-2021
+2021	talk	Organizing committee	Matthew Amy [organizer]#116/3046;Ross Duncan [organizer]#87/1359;Robert Rand [organizer]#55/10359	https://pldi21.sigplan.org/home/planqc-2021
+2021	session	Programme		https://pldi21.sigplan.org/home/planqc-2021
+2021	invited	From Verified Compilation to Shor's Algorithm	Michael Hicks#h/MichaelWHicks	https://pldi21.sigplan.org/home/planqc-2021
+2021	talk	qKleene: Verification of Quantum RAM Made Easy	Giulia De Santis#192/5901;Roberto Giacobazzi#g/RobertoGiacobazzi;Margherita Zorzi#12/4177	https://pldi21.sigplan.org/home/planqc-2021
+2021	talk	JKQ: JKU Tools for Quantum Computing	Robert Wille#98/1744;Stefan Hillmich#179/2938;Lukas Burgholzer#241/4352	https://pldi21.sigplan.org/home/planqc-2021
+2021	talk	Open Quantum Assembly Language	Andrew Cross#119/4603;Ali Javadi-Abhari#146/9595;Thomas Alexander#19/6458;Lev Bishop#227/3418;Colm A. Ryan#256/4982;Steven Heidel#425/2518;Niel de Beaudrap#47/6728;John Smolin#;Jay M. Gambetta#166/8752;Blake R. Johnson#196/9082	https://pldi21.sigplan.org/home/planqc-2021
+2021	talk	Quantum and classical registers	Dominique Unruh#u/DominiqueUnruh	https://pldi21.sigplan.org/home/planqc-2021
+2021	talk	Addressable quantum gates	Pablo Arrighi#41/2160;Marin Costes#285/5908;Christopher Cedzich#180/1479;Ulysse Remond#302/0403;Benoît Valiron#48/1480	https://pldi21.sigplan.org/home/planqc-2021
+2021	invited	Quantum compilation using the ZX-calculus	John van de Wetering#185/0520	https://pldi21.sigplan.org/home/planqc-2021
+2021	talk	Quantum routing with fast reversals	Aniruddha Bapat#155/4181;Andrew M. Childs#57/6150;Alexey V. Gorshkov#180/0790;Sam King#287/4854;Eddie Schoute#188/5880;Hrishee Shastri#271/0904	https://pldi21.sigplan.org/home/planqc-2021
+2021	talk	Reducing the CNOT count for Clifford+T circuits on NISQ architectures	Vlad Gheorghiu#129/1641;Sarah Li#214/7834;Michele Mosca#95/2541;Priyanka Mukhopadhyay#144/7796	https://pldi21.sigplan.org/home/planqc-2021
+2021	talk	Toward A Quantum Programming Language for Higher-Level Formal Verification	Finn Voichick#239/9510;Michael Hicks#h/MichaelWHicks	https://pldi21.sigplan.org/home/planqc-2021
+2021	talk	Toward a Type-Theoretic Interpretation of Q# and Statically Enforcing the No-Cloning Theorem	Kartik Singhal#;Sarah Marshall#84/2307;Kesha Hietala#203/8410;Robert Rand#55/10359	https://pldi21.sigplan.org/home/planqc-2021
+2021	talk	Extending Gottesman Types Beyond the Clifford Group	Robert Rand#55/10359;Aarthi Sundaram#144/2304;Kartik Singhal#;Brad Lackey#184/0188	https://pldi21.sigplan.org/home/planqc-2021
+2021	invited	Theory, Design, and Implementation of Projection-based Assertions for Quantum Debugging and Testing	Yufei Ding#127/9591	https://pldi21.sigplan.org/home/planqc-2021
+2021	talk	Mitiq: a Python toolkit for quantum error mitigation	Ryan LaRose#213/7985;Andrea Mari#70/1198;Sarah Kaiser#156/0241;Peter J. Karalekas#256/5105;Nathan Shammah#274/3097;William J. Zeng#185/0868	https://pldi21.sigplan.org/home/planqc-2021
+2021	talk	Expanding the VOQC Toolkit	Kesha Hietala#203/8410;Liyi Li#142/1135-2;Akshaj Gaur#354/9144;Aaron Green#;Robert Rand#55/10359;Xiaodi Wu#66/8037-1;Michael Hicks#h/MichaelWHicks	https://pldi21.sigplan.org/home/planqc-2021
+2022	session	Organizers		https://icfp22.sigplan.org/home/planqc-2022
+2022	talk	Organizing committee	Matthew Amy [organizer]#116/3046;Ross Duncan [organizer]#87/1359;Robert Rand [organizer]#55/10359;Neil J. Ross [organizer]#90/3723	https://icfp22.sigplan.org/home/planqc-2022
+2022	session	Programme		https://icfp22.sigplan.org/home/planqc-2022
+2022	keynote	Twist: Sound Reasoning for Purity and Entanglement in Quantum Programs	Charles Yuan#303/1102	https://icfp22.sigplan.org/home/planqc-2022
+2022	talk	Quantum relational Hoare logic, towards a formalization	Dominique Unruh#u/DominiqueUnruh	https://icfp22.sigplan.org/home/planqc-2022
+2022	talk	Type-safe (Variational) Quantum Programming in Idris	Liliane-Joy Dandy#307/3125;Emmanuel Jeandel#j/EmmanuelJeandel;Vladimir Zamdzhiev#144/7467	https://icfp22.sigplan.org/home/planqc-2022
+2022	talk	Quantum Programming with Data Structures	Charles Yuan#303/1102;Michael Carbin#07/3119	https://icfp22.sigplan.org/home/planqc-2022
+2022	talk	Topological Quantum Programming in TED-K	Hisham Sati#443/2921;Urs Schreiber#150/6134	https://icfp22.sigplan.org/home/planqc-2022
+2022	talk	Qrisp: A Framework for Compilable High-Level Programming of Gate-Based Quantum Computers	Raphael Seidel#304/4544;Sebastian Bock#217/2835;Nikolay Tcholtchev#81/7591;Manfred Hauswirth#h/ManfredHauswirth	https://icfp22.sigplan.org/home/planqc-2022
+2022	talk	Analyzing quantum programs using the power of interaction	Agnes Villanyi#345/9416;Charles Yuan#303/1102;Christopher McNally#313/0032	https://icfp22.sigplan.org/home/planqc-2022
+2022	talk	Q*: Implementing Quantum Separation Logic in F*	Kesha Hietala#203/8410;Sarah Marshall#84/2307;Robert Rand#55/10359;Nikhil Swamy#11/5568	https://icfp22.sigplan.org/home/planqc-2022
+2022	talk	Optimal synthesis into fixed XX interactions	Eric C. Peterson#195/7946;Lev S. Bishop#324/5105;Ali Javadi-Abhari#146/9595	https://icfp22.sigplan.org/home/planqc-2022
+2022	talk	Encoding High-level Quantum Programs as SZX-diagrams	Agustin Borgna#309/3369;Rafael Romero#75/950-2	https://icfp22.sigplan.org/home/planqc-2022
+2022	talk	Adventures in Qutrit Compilation	Lia Yeh#292/8066;John van de Wetering#185/0520	https://icfp22.sigplan.org/home/planqc-2022
+2024	session	Organizers		https://popl24.sigplan.org/home/planqc-2024
+2024	talk	Organizing committee	Mathys Rennela [organizer]#153/3117;Matthew Amy [organizer]#116/3046;Ross Duncan [organizer]#87/1359;Robert Rand [organizer]#55/10359;Neil J. Ross [organizer]#90/3723	https://popl24.sigplan.org/home/planqc-2024
+2024	session	Programme		https://popl24.sigplan.org/home/planqc-2024
+2024	keynote	Monoidal Adventures	Conor McBride#34/6643	https://popl24.sigplan.org/home/planqc-2024
+2024	talk	Introducing BRAT	Ross Duncan#87/1359;Mark Koch#310/9592;Alan Lawrence#292/3882;Conor McBride#34/6643;Craig Roy#419/8577	https://popl24.sigplan.org/home/planqc-2024
+2024	talk	Circuit Width Estimation via Effect Typing and Linear Dependency (Extended Abstract)	Andrea Colledan#292/3895;Ugo Dal Lago#44/3105	https://popl24.sigplan.org/home/planqc-2024
+2024	talk	Graphical Primitive Recursion For String Diagrams	Zhulien Zhelezchev#;Aleks Kissinger#72/7260	https://popl24.sigplan.org/home/planqc-2024
+2024	talk	Optimal compilation of parametrised quantum circuits	John van de Wetering#185/0520;Richie Yeung#279/3678;Tuomas Laakkonen#336/3623;Aleks Kissinger#72/7260	https://popl24.sigplan.org/home/planqc-2024
+2024	talk	Polynomial-time Classical Simulation of Roetteler's Shifted Bent Function Algorithm	Lucas Stinchcombe#255/7725;Matthew Amy#116/3046	https://popl24.sigplan.org/home/planqc-2024
+2024	talk	Qadence: a differentiable interface for digital-analog programs	Dominik Seitz#170/1144;Niklas Heim#248/7492;João P. Moutinho#308/7174;Roland Guichard#297/7728;Vytautas Abramavicius#367/5807;Aleksander Wennersteen#367/5484;Gert-Jan Both#278/3328;Mario Dagrada#224/8767;Vincent E. Elfving#268/6592	https://popl24.sigplan.org/home/planqc-2024
+2024	talk	A feasible and unitary programming language with quantum control	Alejandro Díaz-Caro#86/4871;Emmanuel Hainry#80/14;Romain Péchoux#09/4951;Mário Silva#90/8774-1	https://popl24.sigplan.org/home/planqc-2024
+2024	talk	GUPPY: Pythonic Quantum-Classical Programming	Mark Koch#310/9592;Alan Lawrence#292/3882;Kartik Singhal#392/5627;Seyon Sivarajah#236/6226;Ross Duncan#87/1359	https://popl24.sigplan.org/home/planqc-2024
+2024	talk	Quantum and Classical Control (work-in-progress)	Kinnari Dave#307/4506;Louis Lemonnier#301/9062;Romain Péchoux#09/4951;Vladimir Zamdzhiev#144/7467	https://popl24.sigplan.org/home/planqc-2024
+2024	talk	Effect Semantics for Quantum Protocols	Lorenzo Ceragioli#235/1550;Fabio Gadducci#g/FabioGadducci;Giuseppe Lomurno#360/6155;Gabriele Tedeschi#65/11243-1	https://popl24.sigplan.org/home/planqc-2024
+2024	talk	QbC: Quantum Correctness by Construction	Anurudh Peduri#301/8269;Ina Schaefer#03/4484;Michael Walter#66/2288-5	https://popl24.sigplan.org/home/planqc-2024
+2024	talk	Quantum Controlled Measurements via Program Transformation	Kengo Hirata#393/0553;Takeshi Tsukada#97/7182	https://popl24.sigplan.org/home/planqc-2024
+2024	talk	QGAT: A Generate-and-Test Paradigm for Quantum Circuits	Ulrik de Muelenaere#	https://popl24.sigplan.org/home/planqc-2024
+2025	session	Organizers		https://popl25.sigplan.org/home/planqc-2025
+2025	talk	Organizing committee	Jennifer Paykin [organizer]#39/9376;Matthew Amy [organizer]#116/3046;Ross Duncan [organizer]#87/1359;Robert Rand [organizer]#55/10359;Mathys Rennela [organizer]#153/3117	https://popl25.sigplan.org/home/planqc-2025
+2025	session	Programme		https://popl25.sigplan.org/home/planqc-2025
+2025	keynote	Unlocking quantum potential with software and compilers	Kaitlin N. Smith#201/5063	https://popl25.sigplan.org/home/planqc-2025
+2025	talk	HUGR: A Quantum-Classical Intermediate Representation	Seyon Sivarajah#236/6226;Mark Koch#310/9592;Agustin Borgna#309/3369;Alan Lawrence#292/3882;Alec Edgington#363/4094;Douglas Wilson#74/7739;Craig Roy#419/8577;Luca Mondada#191/0003;Lukas Heidemann#320/8049;Ross Duncan#87/1359	https://popl25.sigplan.org/home/planqc-2025
+2025	talk	QuteFuzz: Fuzzing quantum compilers using randomly generated circuits with control flow and subcircuits	Ilan Iwumbwe#;Benny Zong Liu#;John Wickerson#21/7915	https://popl25.sigplan.org/home/planqc-2025
+2025	talk	The Quantum Abstract Machine	Le Chang#21/2841;Liyi Li#142/1135-2;Rance Cleaveland#c/RCleaveland;Mingwei Zhu#179/0763;Xiaodi Wu#66/8037-1	https://popl25.sigplan.org/home/planqc-2025
+2025	talk	Algebraic and denotational semantics for Classically Controlled Quantum Communication	Theo Wang#398/3174;Sam Staton#07/197	https://popl25.sigplan.org/home/planqc-2025
+2025	talk	Towards Quantum Multiparty Session Types	Ivan Lanese#56/3713;Ugo Dal Lago#44/3105;Vikraman Choudhury#205/2352	https://popl25.sigplan.org/home/planqc-2025
+2025	talk	Concurrent Quantum Separation Logic for Fine-Grained Parallelism	Yusuke Matsushita#87/3554-2;Kengo Hirata#393/0553;Ryo Wakizaka#339/7173	https://popl25.sigplan.org/home/planqc-2025
+2025	talk	Verifying the Equivalence of Parameterized Quantum Circuits	Scott Wesley#297/5604;Neil J. Ross#90/3723	https://popl25.sigplan.org/home/planqc-2025
+2025	talk	An Automata-based Framework for Quantum Circuit Verification	Parosh Aziz Abdulla#a/PAAbdulla;Yo-Ga Chen#391/2120;Yu-Fang Chen#76/1885;Kai-Min Chung#11/6568;Lukáš Holík#64/6177;Ondřej Lengál#47/7646;Jyun-Ao Lin#338/7203;Fang-Yi Lo#244/4946;Wei-Lun Tsai#74/5498;Di-De Yen#142/2911	https://popl25.sigplan.org/home/planqc-2025
+2025	talk	Quantum Register Machine: Efficient Implementation of Quantum Recursive Programs (Extended Abstract)	Zhicheng Zhang#92/6707-10;Mingsheng Ying#13/6525	https://popl25.sigplan.org/home/planqc-2025
+2025	talk	Programming with Projective Cliffords	Jennifer Paykin#39/9376;Sam Winnick#383/9558	https://popl25.sigplan.org/home/planqc-2025
+2025	talk	Proto-Quipper with Reversing and Control	Peng Fu#96/2657-1;Kohei Kishida#72/6100;Neil J. Ross#90/3723;Peter Selinger#s/PeterSelinger	https://popl25.sigplan.org/home/planqc-2025
+2025	talk	Imperative Quantum Programming with Ownership and Borrowing in Guppy	Mark Koch#310/9592;Agustin Borgna#309/3369;Craig Roy#419/8577;Alan Lawrence#292/3882;Kartik Singhal#392/5627;Seyon Sivarajah#236/6226;Ross Duncan#87/1359	https://popl25.sigplan.org/home/planqc-2025
+2025	poster	AutoQASM: Imperative quantum programming in Python	Ryan Shaffer#216/9466;Lauren Capelluto#435/9469;Yi-Ting Chen#;Aaron Berdy#;Kshitij Chhabra#282/3402;Jean-Christophe Jaskula#;Eric Kessler#343/5543;Yunong Shi#236/5902	https://popl25.sigplan.org/home/planqc-2025
+2025	poster	Compiling Qunity: From High-Level Quantum Programs to Circuits	Mikhail Mints#414/8017;Finn Voichick#239/9510;Robert Rand#55/10359	https://popl25.sigplan.org/home/planqc-2025
+2025	poster	Expressing and Analyzing Quantum Algorithms with Qualtran	Matthew P. Harrigan#215/9286	https://popl25.sigplan.org/home/planqc-2025
+2025	poster	Fusion and flow: formal protocols to reliably build photonic graph states	Giovanni de Felice#213/7637;Boldizsár Poór#271/5966;Lia Yeh#292/8066;William Cashman#417/5122	https://popl25.sigplan.org/home/planqc-2025
+2025	poster	Lightweight functional verification of quantum programs	Kevin Ye#380/9835;Matthew Amy#116/3046	https://popl25.sigplan.org/home/planqc-2025
+2025	poster	Qutes: a Pathway to High-Level Quantum Programming	Simone Faro#92/5606;Francesco Pio Marino#247/1174;Gabriele Messina#	https://popl25.sigplan.org/home/planqc-2025
+2025	poster	Restricted Evolution as a Strategy for Constant Runtime Error Mitigation	Gaurav Saxena#28/5706;Thi Ha Kyaw#284/0879	https://popl25.sigplan.org/home/planqc-2025
+2025	poster	Sdim: A Qudit Stabilizer Simulator	Adeeb Kabir#373/6881;Steven Nguyen#331/5753;Tijil Kiran#;Anika Kumar#329/6856;Yipeng Huang#168/1953	https://popl25.sigplan.org/home/planqc-2025
+2025	poster	Size Analysis of Imperative Quantum Circuit Building Programs Through Floyd-Hoare Logics	Olga Becci#;Andrea Colledan#292/3895;Ugo Dal Lago#44/3105;Leonardo Venturi#	https://popl25.sigplan.org/home/planqc-2025
+2025	poster	The Focked-up ZX Calculus: Picturing Continuous-Variable Quantum Computation	Razin A. Shaikh#234/3688;Lia Yeh#292/8066;Stefano Gogioso#146/0705	https://popl25.sigplan.org/home/planqc-2025
+2026	session	Organizers		https://popl26.sigplan.org/home/planqc-2026
+2026	talk	Organizing committee	Matthew Amy [organizer]#116/3046;Ross Duncan [organizer]#87/1359;Robert Rand [organizer]#55/10359;Mathys Rennela [organizer]#153/3117;Vladimir Zamdzhiev [organizer]#144/7467	https://popl26.sigplan.org/home/planqc-2026
+2026	session	Programme		https://popl26.sigplan.org/home/planqc-2026
+2026	keynote	Democratizing quantum formal verification: the path-sum way	Christophe Chareton#04/10479	https://popl26.sigplan.org/home/planqc-2026
+2026	talk	Traq: Estimating the Quantum Cost of Classical Programs	Anurudh Peduri#301/8269;Jam Kabeer Ali Khan#420/3202;Gilles Barthe#b/GBarthe;Michael Walter#66/2288-5	https://popl26.sigplan.org/home/planqc-2026
+2026	talk	Programming Abstractions for Quantum Linear Algebra	Charles Yuan#303/1102	https://popl26.sigplan.org/home/planqc-2026
+2026	talk	Verifying Repeat-Until-Success Circuits with AutoQ	Jyun-Ao Lin#338/7203;Yu-Fang Chen#76/1885;Jakub Havlík#;Ondřej Lengál#47/7646;Fang-Yi Lo#244/4946;Wei-Lun Tsai#74/5498	https://popl26.sigplan.org/home/planqc-2026
+2026	talk	VC-Qiskit: Automated-Interactive Verification of Qiskit Passes with Minimal Intrusion	Xiaoquan Xu#116/8560;Li Zhou#54/40-13;Mingsheng Ying#13/6525	https://popl26.sigplan.org/home/planqc-2026
+2026	talk	One rig to control them all	Chris Heunen#43/5666;Robin Kaarsgaard#163/9898;Louis Lemonnier#301/9062	https://popl26.sigplan.org/home/planqc-2026
+2026	talk	Quantum Coherence Spaces Revisited: A von Neumann (Co)Algebraic Approach	Thea Li#391/6959;Vladimir Zamdzhiev#144/7467	https://popl26.sigplan.org/home/planqc-2026
+2026	talk	A Graded Modal Type Theory for Pulse Schedules	Robin Adams#09/622-1;Jean-Philippe Bernardy#47/929;Lorenzo Perticone#344/2049;Jeremy Pope#223/4228	https://popl26.sigplan.org/home/planqc-2026
+2026	talk	Efficient Parallel Compilation and Profiling of Quantum Circuits at Large Scales	Jane Moore#339/9573;Michael Hart#45/6430;John McAllister#58/4124	https://popl26.sigplan.org/home/planqc-2026
+2026	talk	A Unified Assertion-Based Framework for Classical-Quantum Program Verification	Yingte Xu#340/4226	https://popl26.sigplan.org/home/planqc-2026
+2026	talk	A Pulse-Level DSL for Real-Time Quantum Control with Hardware Compilation and Emulation	Yu-Hsuan Wu#116/3463;Yue Shi#;Junyi Liu#122/7374-2;Yuxiang Peng#163/6048-4	https://popl26.sigplan.org/home/planqc-2026
+2026	talk	Quantum Assertion Testing Without Mid-Circuit Measurement: Strategies and Lower Bounds	Shengyuan Yang#13/5839;Charles Yuan#303/1102	https://popl26.sigplan.org/home/planqc-2026
+2026	talk	Compiling Quantum Lambda-Terms into Circuits via the Geometry of Interaction	Kostia Chardonnet#270/6032;Ugo Dal Lago#44/3105;Naohiko Hoshino#61/5628;Paolo Pistone#147/5177	https://popl26.sigplan.org/home/planqc-2026
+2026	talk	Towards a Hierarchical Quantum Circuit Language	William Schober#;Scott Wesley#297/5604	https://popl26.sigplan.org/home/planqc-2026
+2026	talk	Denotational semantics for stabiliser quantum programs	Robert I. Booth#328/1624;Cole Comfort#203/8762	https://popl26.sigplan.org/home/planqc-2026
+2026	poster	Embedding a Type-safe Quantum-Lambda Calculus in Haskell	Jessica Foster#442/5291;Nicola Assolini#306/5955;Samantha Frohlich#307/2844;Meng Wang#93/6765-2	https://popl26.sigplan.org/home/planqc-2026
+2026	poster	Strictness by Rewrite: Formalising Bipermutative Categories and Quantum Program Semantics in Agda	Malin Altenmüller#331/3587;Robin Kaarsgaard#163/9898	https://popl26.sigplan.org/home/planqc-2026
+2026	poster	QUAPLA: a Library for Exact Linear Algebra on Quantum Computers	Ulysse Dupont-Latapie#;Ludovic Perret#42/3351	https://popl26.sigplan.org/home/planqc-2026
+2026	poster	Graphix: An Open-Source Compiler and Simulator for Measurement-Based Quantum Computation	Maxime Garnier#310/0257;Emlyn Graham#449/7887;Thierry Martinez#25/1471;Mateo Uldemolins#	https://popl26.sigplan.org/home/planqc-2026
+2026	poster	Towards a New Logic for Higher Order Quantum Computation	Julien Lamiroy#446/8441	https://popl26.sigplan.org/home/planqc-2026
+2026	poster	The MBQCert Project	Maxime Garnier#310/0257;Emlyn Graham#449/7887;Thierry Martinez#25/1471;Mateo Uldemolins#	https://popl26.sigplan.org/home/planqc-2026
+2026	poster	Resource-Aware Hybrid Quantum Programming with General Recursion and Quantum Control	Kostia Chardonnet#270/6032;Emmanuel Hainry#80/14;Romain Péchoux#09/4951;Thomas Vinet#420/2348	https://popl26.sigplan.org/home/planqc-2026
+2026	poster	Towards a Non-linear Quantum Lambda Calculus	Rikiya Kashiwagi#;Atsushi Igarashi#34/589	https://popl26.sigplan.org/home/planqc-2026
+2026	poster	Mutability in Quantum Programming Languages	Alex Rice#154/3422	https://popl26.sigplan.org/home/planqc-2026
+2026	poster	Functional Quantum Circuit Simulation with Tensor Term Rank Reduction	Fritz Henglein#h/FritzHenglein;Thobias Seth Larsen#;Mads Rehof#408/3841;Sjúrður Skorheim#	https://popl26.sigplan.org/home/planqc-2026

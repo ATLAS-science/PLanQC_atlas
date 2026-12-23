@@ -1,0 +1,18 @@
+# PLanQC 2022, held with ICFP 2022
+# source: https://icfp22.sigplan.org/home/planqc-2022 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Matthew Amy {Matthew Amy Dblpbbgxdaeg} [organizer]; Ross Duncan {Ross Duncan Dblpihxbdfj} [organizer]; Robert Rand {Robert Rand Dblpffxbadfj} [organizer]; Neil J. Ross {Neil J. Ross Dblpjaxdhcd} [organizer]
+@session Programme | 
+@keynote Twist: Sound Reasoning for Purity and Entanglement in Quantum Programs | Charles Yuan {Charles Yuan Dblpdadxbbac}
+@talk Quantum relational Hoare logic, towards a formalization | Dominique Unruh {Dominique Unruh Dblpuxdominiqueunruh}
+@talk Type-safe (Variational) Quantum Programming in Idris | Liliane-Joy Dandy {Liliane-Joy Dandy Dblpdahxdbcf}; Emmanuel Jeandel {Emmanuel Jeandel Dblpjxemmanueljeandel}; Vladimir Zamdzhiev {Vladimir Zamdzhiev Dblpbeexhegh}
+@talk Quantum Programming with Data Structures | Charles Yuan {Charles Yuan Dblpdadxbbac}; Michael Carbin {Michael Carbin Dblpahxdbbj}
+@talk Topological Quantum Programming in TED-K | Hisham Sati {Hisham Sati Dblpeedxcjcb}; Urs Schreiber {Urs Schreiber Dblpbfaxgbde}
+@talk Qrisp: A Framework for Compilable High-Level Programming of Gate-Based Quantum Computers | Raphael Seidel {Raphael Seidel Dblpdaexefee}; Sebastian Bock {Sebastian Bock Dblpcbhxcidf}; Nikolay Tcholtchev {Nikolay Tcholtchev Dblpibxhfjb}; Manfred Hauswirth {Manfred Hauswirth Dblphxmanfredhauswirth}
+@talk Analyzing quantum programs using the power of interaction | Agnes Villanyi {Agnes Villanyi Dblpdefxjebg}; Charles Yuan {Charles Yuan Dblpdadxbbac}; Christopher McNally {Christopher McNally Dblpdbdxaadc}
+@talk Q*: Implementing Quantum Separation Logic in F* | Kesha Hietala {Kesha Hietala Dblpcadxieba}; Sarah Marshall {Sarah Marshall Dblpiexcdah}; Robert Rand {Robert Rand Dblpffxbadfj}; Nikhil Swamy {Nikhil Swamy Dblpbbxffgi}
+@talk Optimal synthesis into fixed XX interactions | Eric C. Peterson {Eric C. Peterson Dblpbjfxhjeg}; Lev S. Bishop {Lev S. Bishop Dblpdcexfbaf}; Ali Javadi-Abhari {Ali Javadi-Abhari Dblpbegxjfjf}
+@talk Encoding High-level Quantum Programs as SZX-diagrams | Agustin Borgna {Agustin Borgna Dblpdajxddgj}; Rafael Romero {Rafael Romero Dblphfxjfayc}
+@talk Adventures in Qutrit Compilation | Lia Yeh {Lia Yeh Dblpcjcxiagg}; John van de Wetering {John van de Wetering Dblpbifxafca}

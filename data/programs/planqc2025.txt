@@ -1,0 +1,30 @@
+# PLanQC 2025, held with POPL 2025
+# source: https://popl25.sigplan.org/home/planqc-2025 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Jennifer Paykin {Jennifer Paykin Dblpdjxjdhg} [organizer]; Matthew Amy {Matthew Amy Dblpbbgxdaeg} [organizer]; Ross Duncan {Ross Duncan Dblpihxbdfj} [organizer]; Robert Rand {Robert Rand Dblpffxbadfj} [organizer]; Mathys Rennela {Mathys Rennela Dblpbfdxdbbh} [organizer]
+@session Programme | 
+@keynote Unlocking quantum potential with software and compilers | Kaitlin N. Smith {Kaitlin N. Smith Dblpcabxfagd}
+@talk HUGR: A Quantum-Classical Intermediate Representation | Seyon Sivarajah {Seyon Sivarajah Dblpcdgxgccg}; Mark Koch {Mark Koch Dblpdbaxjfjc}; Agustin Borgna {Agustin Borgna Dblpdajxddgj}; Alan Lawrence {Alan Lawrence Dblpcjcxdiic}; Alec Edgington {Alec Edgington Dblpdgdxeaje}; Douglas Wilson {Douglas Wilson Dblphexhhdj}; Craig Roy {Craig Roy Dblpebjxifhh}; Luca Mondada {Luca Mondada Dblpbjbxaaad}; Lukas Heidemann {Lukas Heidemann Dblpdcaxiaej}; Ross Duncan {Ross Duncan Dblpihxbdfj}
+@talk QuteFuzz: Fuzzing quantum compilers using randomly generated circuits with control flow and subcircuits | Ilan Iwumbwe; Benny Zong Liu; John Wickerson {John Wickerson Dblpcbxhjbf}
+@talk The Quantum Abstract Machine | Le Chang {Le Chang Dblpcbxcieb}; Liyi Li {Liyi Li Dblpbecxbbdfyc}; Rance Cleaveland {Rance Cleaveland Dblpcxrcleaveland}; Mingwei Zhu {Mingwei Zhu Dblpbhjxahgd}; Xiaodi Wu {Xiaodi Wu Dblpggxiadhyb}
+@talk Algebraic and denotational semantics for Classically Controlled Quantum Communication | Theo Wang {Theo Wang Dblpdjixdbhe}; Sam Staton {Sam Staton Dblpahxbjh}
+@talk Towards Quantum Multiparty Session Types | Ivan Lanese {Ivan Lanese Dblpfgxdhbd}; Ugo Dal Lago {Ugo Dal Lago Dblpeexdbaf}; Vikraman Choudhury {Vikraman Choudhury Dblpcafxcdfc}
+@talk Concurrent Quantum Separation Logic for Fine-Grained Parallelism | Yusuke Matsushita {Yusuke Matsushita Dblpihxdffeyc}; Kengo Hirata {Kengo Hirata Dblpdjdxaffd}; Ryo Wakizaka {Ryo Wakizaka Dblpddjxhbhd}
+@talk Verifying the Equivalence of Parameterized Quantum Circuits | Scott Wesley {Scott Wesley Dblpcjhxfgae}; Neil J. Ross {Neil J. Ross Dblpjaxdhcd}
+@talk An Automata-based Framework for Quantum Circuit Verification | Parosh Aziz Abdulla {Parosh Aziz Abdulla Dblpaxpaabdulla}; Yo-Ga Chen {Yo-Ga Chen Dblpdjbxcbca}; Yu-Fang Chen {Yu-Fang Chen Dblphgxbiif}; Kai-Min Chung {Kai-Min Chung Dblpbbxgfgi}; Lukáš Holík {Lukáš Holík Dblpgexgbhh}; Ondřej Lengál {Ondřej Lengál Dblpehxhgeg}; Jyun-Ao Lin {Jyun-Ao Lin Dblpddixhcad}; Fang-Yi Lo {Fang-Yi Lo Dblpceexejeg}; Wei-Lun Tsai {Wei-Lun Tsai Dblphexfeji}; Di-De Yen {Di-De Yen Dblpbecxcjbb}
+@talk Quantum Register Machine: Efficient Implementation of Quantum Recursive Programs (Extended Abstract) | Zhicheng Zhang {Zhicheng Zhang Dblpjcxghahyba}; Mingsheng Ying {Mingsheng Ying Dblpbdxgfcf}
+@talk Programming with Projective Cliffords | Jennifer Paykin {Jennifer Paykin Dblpdjxjdhg}; Sam Winnick {Sam Winnick Dblpdidxjffi}
+@talk Proto-Quipper with Reversing and Control | Peng Fu {Peng Fu Dblpjgxcgfhyb}; Kohei Kishida {Kohei Kishida Dblphcxgbaa}; Neil J. Ross {Neil J. Ross Dblpjaxdhcd}; Peter Selinger {Peter Selinger Dblpsxpeterselinger}
+@talk Imperative Quantum Programming with Ownership and Borrowing in Guppy | Mark Koch {Mark Koch Dblpdbaxjfjc}; Agustin Borgna {Agustin Borgna Dblpdajxddgj}; Craig Roy {Craig Roy Dblpebjxifhh}; Alan Lawrence {Alan Lawrence Dblpcjcxdiic}; Kartik Singhal {Kartik Singhal Dblpdjcxfgch}; Seyon Sivarajah {Seyon Sivarajah Dblpcdgxgccg}; Ross Duncan {Ross Duncan Dblpihxbdfj}
+@poster AutoQASM: Imperative quantum programming in Python | Ryan Shaffer {Ryan Shaffer Dblpcbgxjegg}; Lauren Capelluto {Lauren Capelluto Dblpedfxjegj}; Yi-Ting Chen; Aaron Berdy; Kshitij Chhabra {Kshitij Chhabra Dblpcicxdeac}; Jean-Christophe Jaskula; Eric Kessler {Eric Kessler Dblpdedxffed}; Yunong Shi {Yunong Shi Dblpcdgxfjac}
+@poster Compiling Qunity: From High-Level Quantum Programs to Circuits | Mikhail Mints {Mikhail Mints Dblpebexiabh}; Finn Voichick {Finn Voichick Dblpcdjxjfba}; Robert Rand {Robert Rand Dblpffxbadfj}
+@poster Expressing and Analyzing Quantum Algorithms with Qualtran | Matthew P. Harrigan {Matthew P. Harrigan Dblpcbfxjcig}
+@poster Fusion and flow: formal protocols to reliably build photonic graph states | Giovanni de Felice {Giovanni de Felice Dblpcbdxhgdh}; Boldizsár Poór {Boldizsár Poór Dblpchbxfjgg}; Lia Yeh {Lia Yeh Dblpcjcxiagg}; William Cashman {William Cashman Dblpebhxfbcc}
+@poster Lightweight functional verification of quantum programs | Kevin Ye {Kevin Ye Dblpdiaxjidf}; Matthew Amy {Matthew Amy Dblpbbgxdaeg}
+@poster Qutes: a Pathway to High-Level Quantum Programming | Simone Faro {Simone Faro Dblpjcxfgag}; Francesco Pio Marino {Francesco Pio Marino Dblpcehxbbhe}; Gabriele Messina
+@poster Restricted Evolution as a Strategy for Constant Runtime Error Mitigation | Gaurav Saxena {Gaurav Saxena Dblpcixfhag}; Thi Ha Kyaw {Thi Ha Kyaw Dblpciexaihj}
+@poster Sdim: A Qudit Stabilizer Simulator | Adeeb Kabir {Adeeb Kabir Dblpdhdxgiib}; Steven Nguyen {Steven Nguyen Dblpddbxfhfd}; Tijil Kiran; Anika Kumar {Anika Kumar Dblpdcjxgifg}; Yipeng Huang {Yipeng Huang Dblpbgixbjfd}
+@poster Size Analysis of Imperative Quantum Circuit Building Programs Through Floyd-Hoare Logics | Olga Becci; Andrea Colledan {Andrea Colledan Dblpcjcxdijf}; Ugo Dal Lago {Ugo Dal Lago Dblpeexdbaf}; Leonardo Venturi
+@poster The Focked-up ZX Calculus: Picturing Continuous-Variable Quantum Computation | Razin A. Shaikh {Razin A. Shaikh Dblpcdexdgii}; Lia Yeh {Lia Yeh Dblpcjcxiagg}; Stefano Gogioso {Stefano Gogioso Dblpbegxahaf}
