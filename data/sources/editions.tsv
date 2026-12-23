@@ -1,0 +1,8 @@
+# One row per edition of PLanQC. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2020	1	popl	January 19, 2020	New Orleans, LA, USA	https://popl20.sigplan.org/home/planqc-2020
+2	2021	0	pldi	June 22, 2021	Montreal, Canada (held online)	https://pldi21.sigplan.org/home/planqc-2021
+3	2022	0	icfp	September 15, 2022	Ljubljana, Slovenia	https://icfp22.sigplan.org/home/planqc-2022
+4	2024	0	popl	January 20, 2024	London, UK	https://popl24.sigplan.org/home/planqc-2024
+5	2025	0	popl	January 25, 2025	Denver, CO, USA	https://popl25.sigplan.org/home/planqc-2025
+6	2026	0	popl	January 12, 2026	Rennes, France	https://popl26.sigplan.org/home/planqc-2026

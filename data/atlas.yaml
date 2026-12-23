@@ -1,0 +1,22 @@
+# Settings of the PLanQC atlas. Read by tools/build_atlas.py.
+id: planqc
+short: "PLanQC"
+name: "International Workshop on Programming Languages for Quantum Computing"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PLanQC_atlas
+site: https://atlas-science.github.io/PLanQC_atlas/
+intro: >-
+  Every circle is a person who took part in PLanQC, the International Workshop on Programming Languages for Quantum Computing:
+  a workshop on programming languages for quantum computers.
+  It met with POPL in 2020, 2024, 2025 and 2026, with PLDI in 2021 and with ICFP in 2022.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://popl20.sigplan.org/home/planqc-2020, https://pldi21.sigplan.org/home/planqc-2021, https://icfp22.sigplan.org/home/planqc-2022, https://popl24.sigplan.org/home/planqc-2024, https://popl25.sigplan.org/home/planqc-2025, https://popl26.sigplan.org/home/planqc-2026).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers of 2020.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

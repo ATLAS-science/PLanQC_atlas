@@ -1,0 +1,122 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Programme,,,,planqc2020.txt
+1,2020,invited,Quantum Computing for Programming Languages Researchers,Jennifer Paykin,Programme,,planqc2020.txt
+1,2020,invited,Dependently Typed Quantum Programming in Proto-Quipper,Peter Selinger,Programme,,planqc2020.txt
+1,2020,invited,Q# - Going Beyond Quantum Circuits,Bettina Heim,Programme,,planqc2020.txt
+1,2020,invited,Resource-Efficient Quantum Computing by Breaking Abstractions,Frederic T. Chong,Programme,,planqc2020.txt
+1,2020,talk,Tuning up entanglement through the cloud using Qiskit-OpenPulse,Thomas Alexander; Naoki Kanazawa; Daniel Egger; Ali Javadi-Abhari; David C. McKay,Programme,,planqc2020.txt
+1,2020,talk,Tracking Errors through Types in Quantum Programs,Kesha Hietala; Robert Rand; Michael Hicks,Programme,,planqc2020.txt
+1,2020,talk,Quantum CPOs,Andre Kornell; Bert Lindenhovius; Michael W. Mislove,Programme,,planqc2020.txt
+1,2020,talk,Runtime Analysis of Quantum Programs: A Formal Approach,Federico Olmedo; Alejandro Díaz-Caro,Programme,,planqc2020.txt
+1,2020,talk,Qbricks: formal verification in quantum computing,Christophe Chareton; Sébastien Bardin; François Bobot; Valentin Perrelle; Benoît Valiron,Programme,,planqc2020.txt
+1,2020,talk,A Verified Optimizer for Quantum Circuits,Kesha Hietala; Robert Rand; Shih-Han Hung; Xiaodi Wu; Michael Hicks,Programme,,planqc2020.txt
+1,2020,talk,Optimal Two-Qubit Circuits for Universal Fault-Tolerant Quantum Computation,Andrew N. Glaudell; Neil J. Ross; Jacob M. Taylor,Programme,,planqc2020.txt
+1,2020,talk,Context-Sensitive and Duration-Aware Qubit Mapping for Various NISQ Devices,Yu Zhang; Haowei Deng; Quanxi Li,Programme,,planqc2020.txt
+1,2020,talk,Quingo: A Domain Specific Language for Quantum Computing with NISQ Features,Xiang Fu; Jintao Yu; Xing Su; Hanru Jiang; Hua Wu; Dong Chen; Fucheng Cheng; Xi Deng; Jinrong Zhang; Lei Jin; Yihang Yang; Le Xu; Chunchao Hu; Anqi Huang; Guangyao Huang; Xiaogang Qiang; Mingtang Deng; Ping Xu; Wanwei Liu; Yuxin Deng; Junjie Wu; Yuan Feng,Programme,,planqc2020.txt
+1,2020,talk,Extending Modern C++ for Heterogeneous Quantum-Classical Computing,Alexander McCaskey; Tiffany Mintz; Eugene Dumitrescu; Sarah Powers; Shirley Moore; Pavel Lougovski,Programme,,planqc2020.txt
+1,2020,talk,Formalization of a Programming Language for Quantum Circuits with Measurement and Classical Control,Dongho Lee; Sébastien Bardin; Valentin Perrelle; Benoît Valiron,Programme,,planqc2020.txt
+1,2020,talk,Automated distribution of quantum circuits via hypergraph partitioning,Pablo Andres-Martinez; Chris Heunen,Programme,,planqc2020.txt
+1,2020,talk,Verified translation between low-level quantum languages,Kartik Singhal; Robert Rand; Michael Hicks,Programme,,planqc2020.txt
+2,2021,session,Organizers,,,,planqc2021.txt
+2,2021,talk,Organizing committee,Matthew Amy (organizer); Ross Duncan (organizer); Robert Rand (organizer),Organizers,,planqc2021.txt
+2,2021,session,Programme,,,,planqc2021.txt
+2,2021,invited,From Verified Compilation to Shor's Algorithm,Michael Hicks,Programme,,planqc2021.txt
+2,2021,talk,qKleene: Verification of Quantum RAM Made Easy,Giulia De Santis; Roberto Giacobazzi; Margherita Zorzi,Programme,,planqc2021.txt
+2,2021,talk,JKQ: JKU Tools for Quantum Computing,Robert Wille; Stefan Hillmich; Lukas Burgholzer,Programme,,planqc2021.txt
+2,2021,talk,Open Quantum Assembly Language,Andrew Cross; Ali Javadi-Abhari; Thomas Alexander; Lev Bishop; Colm A. Ryan; Steven Heidel; Niel de Beaudrap; John Smolin; Jay M. Gambetta; Blake R. Johnson,Programme,,planqc2021.txt
+2,2021,talk,Quantum and classical registers,Dominique Unruh,Programme,,planqc2021.txt
+2,2021,talk,Addressable quantum gates,Pablo Arrighi; Marin Costes; Christopher Cedzich; Ulysse Remond; Benoît Valiron,Programme,,planqc2021.txt
+2,2021,invited,Quantum compilation using the ZX-calculus,John van de Wetering,Programme,,planqc2021.txt
+2,2021,talk,Quantum routing with fast reversals,Aniruddha Bapat; Andrew M. Childs; Alexey V. Gorshkov; Sam King; Eddie Schoute; Hrishee Shastri,Programme,,planqc2021.txt
+2,2021,talk,Reducing the CNOT count for Clifford+T circuits on NISQ architectures,Vlad Gheorghiu; Sarah Li; Michele Mosca; Priyanka Mukhopadhyay,Programme,,planqc2021.txt
+2,2021,talk,Toward A Quantum Programming Language for Higher-Level Formal Verification,Finn Voichick; Michael Hicks,Programme,,planqc2021.txt
+2,2021,talk,Toward a Type-Theoretic Interpretation of Q# and Statically Enforcing the No-Cloning Theorem,Kartik Singhal; Sarah Marshall; Kesha Hietala; Robert Rand,Programme,,planqc2021.txt
+2,2021,talk,Extending Gottesman Types Beyond the Clifford Group,Robert Rand; Aarthi Sundaram; Kartik Singhal; Brad Lackey,Programme,,planqc2021.txt
+2,2021,invited,"Theory, Design, and Implementation of Projection-based Assertions for Quantum Debugging and Testing",Yufei Ding,Programme,,planqc2021.txt
+2,2021,talk,Mitiq: a Python toolkit for quantum error mitigation,Ryan LaRose; Andrea Mari; Sarah Kaiser; Peter J. Karalekas; Nathan Shammah; William J. Zeng,Programme,,planqc2021.txt
+2,2021,talk,Expanding the VOQC Toolkit,Kesha Hietala; Liyi Li; Akshaj Gaur; Aaron Green; Robert Rand; Xiaodi Wu; Michael Hicks,Programme,,planqc2021.txt
+3,2022,session,Organizers,,,,planqc2022.txt
+3,2022,talk,Organizing committee,Matthew Amy (organizer); Ross Duncan (organizer); Robert Rand (organizer); Neil J. Ross (organizer),Organizers,,planqc2022.txt
+3,2022,session,Programme,,,,planqc2022.txt
+3,2022,keynote,Twist: Sound Reasoning for Purity and Entanglement in Quantum Programs,Charles Yuan,Programme,,planqc2022.txt
+3,2022,talk,"Quantum relational Hoare logic, towards a formalization",Dominique Unruh,Programme,,planqc2022.txt
+3,2022,talk,Type-safe (Variational) Quantum Programming in Idris,Liliane-Joy Dandy; Emmanuel Jeandel; Vladimir Zamdzhiev,Programme,,planqc2022.txt
+3,2022,talk,Quantum Programming with Data Structures,Charles Yuan; Michael Carbin,Programme,,planqc2022.txt
+3,2022,talk,Topological Quantum Programming in TED-K,Hisham Sati; Urs Schreiber,Programme,,planqc2022.txt
+3,2022,talk,Qrisp: A Framework for Compilable High-Level Programming of Gate-Based Quantum Computers,Raphael Seidel; Sebastian Bock; Nikolay Tcholtchev; Manfred Hauswirth,Programme,,planqc2022.txt
+3,2022,talk,Analyzing quantum programs using the power of interaction,Agnes Villanyi; Charles Yuan; Christopher McNally,Programme,,planqc2022.txt
+3,2022,talk,Q*: Implementing Quantum Separation Logic in F*,Kesha Hietala; Sarah Marshall; Robert Rand; Nikhil Swamy,Programme,,planqc2022.txt
+3,2022,talk,Optimal synthesis into fixed XX interactions,Eric C. Peterson; Lev S. Bishop; Ali Javadi-Abhari,Programme,,planqc2022.txt
+3,2022,talk,Encoding High-level Quantum Programs as SZX-diagrams,Agustin Borgna; Rafael Romero,Programme,,planqc2022.txt
+3,2022,talk,Adventures in Qutrit Compilation,Lia Yeh; John van de Wetering,Programme,,planqc2022.txt
+4,2024,session,Organizers,,,,planqc2024.txt
+4,2024,talk,Organizing committee,Mathys Rennela (organizer); Matthew Amy (organizer); Ross Duncan (organizer); Robert Rand (organizer); Neil J. Ross (organizer),Organizers,,planqc2024.txt
+4,2024,session,Programme,,,,planqc2024.txt
+4,2024,keynote,Monoidal Adventures,Conor McBride,Programme,,planqc2024.txt
+4,2024,talk,Introducing BRAT,Ross Duncan; Mark Koch; Alan Lawrence; Conor McBride; Craig Roy,Programme,,planqc2024.txt
+4,2024,talk,Circuit Width Estimation via Effect Typing and Linear Dependency (Extended Abstract),Andrea Colledan; Ugo Dal Lago,Programme,,planqc2024.txt
+4,2024,talk,Graphical Primitive Recursion For String Diagrams,Zhulien Zhelezchev; Aleks Kissinger,Programme,,planqc2024.txt
+4,2024,talk,Optimal compilation of parametrised quantum circuits,John van de Wetering; Richie Yeung; Tuomas Laakkonen; Aleks Kissinger,Programme,,planqc2024.txt
+4,2024,talk,Polynomial-time Classical Simulation of Roetteler's Shifted Bent Function Algorithm,Lucas Stinchcombe; Matthew Amy,Programme,,planqc2024.txt
+4,2024,talk,Qadence: a differentiable interface for digital-analog programs,Dominik Seitz; Niklas Heim; João P. Moutinho; Roland Guichard; Vytautas Abramavicius; Aleksander Wennersteen; Gert-Jan Both; Mario Dagrada; Vincent E. Elfving,Programme,,planqc2024.txt
+4,2024,talk,A feasible and unitary programming language with quantum control,Alejandro Díaz-Caro; Emmanuel Hainry; Romain Péchoux; Mário Silva,Programme,,planqc2024.txt
+4,2024,talk,GUPPY: Pythonic Quantum-Classical Programming,Mark Koch; Alan Lawrence; Kartik Singhal; Seyon Sivarajah; Ross Duncan,Programme,,planqc2024.txt
+4,2024,talk,Quantum and Classical Control (work-in-progress),Kinnari Dave; Louis Lemonnier; Romain Péchoux; Vladimir Zamdzhiev,Programme,,planqc2024.txt
+4,2024,talk,Effect Semantics for Quantum Protocols,Lorenzo Ceragioli; Fabio Gadducci; Giuseppe Lomurno; Gabriele Tedeschi,Programme,,planqc2024.txt
+4,2024,talk,QbC: Quantum Correctness by Construction,Anurudh Peduri; Ina Schaefer; Michael Walter,Programme,,planqc2024.txt
+4,2024,talk,Quantum Controlled Measurements via Program Transformation,Kengo Hirata; Takeshi Tsukada,Programme,,planqc2024.txt
+4,2024,talk,QGAT: A Generate-and-Test Paradigm for Quantum Circuits,Ulrik de Muelenaere,Programme,,planqc2024.txt
+5,2025,session,Organizers,,,,planqc2025.txt
+5,2025,talk,Organizing committee,Jennifer Paykin (organizer); Matthew Amy (organizer); Ross Duncan (organizer); Robert Rand (organizer); Mathys Rennela (organizer),Organizers,,planqc2025.txt
+5,2025,session,Programme,,,,planqc2025.txt
+5,2025,keynote,Unlocking quantum potential with software and compilers,Kaitlin N. Smith,Programme,,planqc2025.txt
+5,2025,talk,HUGR: A Quantum-Classical Intermediate Representation,Seyon Sivarajah; Mark Koch; Agustin Borgna; Alan Lawrence; Alec Edgington; Douglas Wilson; Craig Roy; Luca Mondada; Lukas Heidemann; Ross Duncan,Programme,,planqc2025.txt
+5,2025,talk,QuteFuzz: Fuzzing quantum compilers using randomly generated circuits with control flow and subcircuits,Ilan Iwumbwe; Benny Zong Liu; John Wickerson,Programme,,planqc2025.txt
+5,2025,talk,The Quantum Abstract Machine,Le Chang; Liyi Li; Rance Cleaveland; Mingwei Zhu; Xiaodi Wu,Programme,,planqc2025.txt
+5,2025,talk,Algebraic and denotational semantics for Classically Controlled Quantum Communication,Theo Wang; Sam Staton,Programme,,planqc2025.txt
+5,2025,talk,Towards Quantum Multiparty Session Types,Ivan Lanese; Ugo Dal Lago; Vikraman Choudhury,Programme,,planqc2025.txt
+5,2025,talk,Concurrent Quantum Separation Logic for Fine-Grained Parallelism,Yusuke Matsushita; Kengo Hirata; Ryo Wakizaka,Programme,,planqc2025.txt
+5,2025,talk,Verifying the Equivalence of Parameterized Quantum Circuits,Scott Wesley; Neil J. Ross,Programme,,planqc2025.txt
+5,2025,talk,An Automata-based Framework for Quantum Circuit Verification,Parosh Aziz Abdulla; Yo-Ga Chen; Yu-Fang Chen; Kai-Min Chung; Lukáš Holík; Ondřej Lengál; Jyun-Ao Lin; Fang-Yi Lo; Wei-Lun Tsai; Di-De Yen,Programme,,planqc2025.txt
+5,2025,talk,Quantum Register Machine: Efficient Implementation of Quantum Recursive Programs (Extended Abstract),Zhicheng Zhang; Mingsheng Ying,Programme,,planqc2025.txt
+5,2025,talk,Programming with Projective Cliffords,Jennifer Paykin; Sam Winnick,Programme,,planqc2025.txt
+5,2025,talk,Proto-Quipper with Reversing and Control,Peng Fu; Kohei Kishida; Neil J. Ross; Peter Selinger,Programme,,planqc2025.txt
+5,2025,talk,Imperative Quantum Programming with Ownership and Borrowing in Guppy,Mark Koch; Agustin Borgna; Craig Roy; Alan Lawrence; Kartik Singhal; Seyon Sivarajah; Ross Duncan,Programme,,planqc2025.txt
+5,2025,poster,AutoQASM: Imperative quantum programming in Python,Ryan Shaffer; Lauren Capelluto; Yi-Ting Chen; Aaron Berdy; Kshitij Chhabra; Jean-Christophe Jaskula; Eric Kessler; Yunong Shi,Programme,,planqc2025.txt
+5,2025,poster,Compiling Qunity: From High-Level Quantum Programs to Circuits,Mikhail Mints; Finn Voichick; Robert Rand,Programme,,planqc2025.txt
+5,2025,poster,Expressing and Analyzing Quantum Algorithms with Qualtran,Matthew P. Harrigan,Programme,,planqc2025.txt
+5,2025,poster,Fusion and flow: formal protocols to reliably build photonic graph states,Giovanni de Felice; Boldizsár Poór; Lia Yeh; William Cashman,Programme,,planqc2025.txt
+5,2025,poster,Lightweight functional verification of quantum programs,Kevin Ye; Matthew Amy,Programme,,planqc2025.txt
+5,2025,poster,Qutes: a Pathway to High-Level Quantum Programming,Simone Faro; Francesco Pio Marino; Gabriele Messina,Programme,,planqc2025.txt
+5,2025,poster,Restricted Evolution as a Strategy for Constant Runtime Error Mitigation,Gaurav Saxena; Thi Ha Kyaw,Programme,,planqc2025.txt
+5,2025,poster,Sdim: A Qudit Stabilizer Simulator,Adeeb Kabir; Steven Nguyen; Tijil Kiran; Anika Kumar; Yipeng Huang,Programme,,planqc2025.txt
+5,2025,poster,Size Analysis of Imperative Quantum Circuit Building Programs Through Floyd-Hoare Logics,Olga Becci; Andrea Colledan; Ugo Dal Lago; Leonardo Venturi,Programme,,planqc2025.txt
+5,2025,poster,The Focked-up ZX Calculus: Picturing Continuous-Variable Quantum Computation,Razin A. Shaikh; Lia Yeh; Stefano Gogioso,Programme,,planqc2025.txt
+6,2026,session,Organizers,,,,planqc2026.txt
+6,2026,talk,Organizing committee,Matthew Amy (organizer); Ross Duncan (organizer); Robert Rand (organizer); Mathys Rennela (organizer); Vladimir Zamdzhiev (organizer),Organizers,,planqc2026.txt
+6,2026,session,Programme,,,,planqc2026.txt
+6,2026,keynote,Democratizing quantum formal verification: the path-sum way,Christophe Chareton,Programme,,planqc2026.txt
+6,2026,talk,Traq: Estimating the Quantum Cost of Classical Programs,Anurudh Peduri; Jam Kabeer Ali Khan; Gilles Barthe; Michael Walter,Programme,,planqc2026.txt
+6,2026,talk,Programming Abstractions for Quantum Linear Algebra,Charles Yuan,Programme,,planqc2026.txt
+6,2026,talk,Verifying Repeat-Until-Success Circuits with AutoQ,Jyun-Ao Lin; Yu-Fang Chen; Jakub Havlík; Ondřej Lengál; Fang-Yi Lo; Wei-Lun Tsai,Programme,,planqc2026.txt
+6,2026,talk,VC-Qiskit: Automated-Interactive Verification of Qiskit Passes with Minimal Intrusion,Xiaoquan Xu; Li Zhou; Mingsheng Ying,Programme,,planqc2026.txt
+6,2026,talk,One rig to control them all,Chris Heunen; Robin Kaarsgaard; Louis Lemonnier,Programme,,planqc2026.txt
+6,2026,talk,Quantum Coherence Spaces Revisited: A von Neumann (Co)Algebraic Approach,Thea Li; Vladimir Zamdzhiev,Programme,,planqc2026.txt
+6,2026,talk,A Graded Modal Type Theory for Pulse Schedules,Robin Adams; Jean-Philippe Bernardy; Lorenzo Perticone; Jeremy Pope,Programme,,planqc2026.txt
+6,2026,talk,Efficient Parallel Compilation and Profiling of Quantum Circuits at Large Scales,Jane Moore; Michael Hart; John McAllister,Programme,,planqc2026.txt
+6,2026,talk,A Unified Assertion-Based Framework for Classical-Quantum Program Verification,Yingte Xu,Programme,,planqc2026.txt
+6,2026,talk,A Pulse-Level DSL for Real-Time Quantum Control with Hardware Compilation and Emulation,Yu-Hsuan Wu; Yue Shi; Junyi Liu; Yuxiang Peng,Programme,,planqc2026.txt
+6,2026,talk,Quantum Assertion Testing Without Mid-Circuit Measurement: Strategies and Lower Bounds,Shengyuan Yang; Charles Yuan,Programme,,planqc2026.txt
+6,2026,talk,Compiling Quantum Lambda-Terms into Circuits via the Geometry of Interaction,Kostia Chardonnet; Ugo Dal Lago; Naohiko Hoshino; Paolo Pistone,Programme,,planqc2026.txt
+6,2026,talk,Towards a Hierarchical Quantum Circuit Language,William Schober; Scott Wesley,Programme,,planqc2026.txt
+6,2026,talk,Denotational semantics for stabiliser quantum programs,Robert I. Booth; Cole Comfort,Programme,,planqc2026.txt
+6,2026,poster,Embedding a Type-safe Quantum-Lambda Calculus in Haskell,Jessica Foster; Nicola Assolini; Samantha Frohlich; Meng Wang,Programme,,planqc2026.txt
+6,2026,poster,Strictness by Rewrite: Formalising Bipermutative Categories and Quantum Program Semantics in Agda,Malin Altenmüller; Robin Kaarsgaard,Programme,,planqc2026.txt
+6,2026,poster,QUAPLA: a Library for Exact Linear Algebra on Quantum Computers,Ulysse Dupont-Latapie; Ludovic Perret,Programme,,planqc2026.txt
+6,2026,poster,Graphix: An Open-Source Compiler and Simulator for Measurement-Based Quantum Computation,Maxime Garnier; Emlyn Graham; Thierry Martinez; Mateo Uldemolins,Programme,,planqc2026.txt
+6,2026,poster,Towards a New Logic for Higher Order Quantum Computation,Julien Lamiroy,Programme,,planqc2026.txt
+6,2026,poster,The MBQCert Project,Maxime Garnier; Emlyn Graham; Thierry Martinez; Mateo Uldemolins,Programme,,planqc2026.txt
+6,2026,poster,Resource-Aware Hybrid Quantum Programming with General Recursion and Quantum Control,Kostia Chardonnet; Emmanuel Hainry; Romain Péchoux; Thomas Vinet,Programme,,planqc2026.txt
+6,2026,poster,Towards a Non-linear Quantum Lambda Calculus,Rikiya Kashiwagi; Atsushi Igarashi,Programme,,planqc2026.txt
+6,2026,poster,Mutability in Quantum Programming Languages,Alex Rice,Programme,,planqc2026.txt
+6,2026,poster,Functional Quantum Circuit Simulation with Tensor Term Rank Reduction,Fritz Henglein; Thobias Seth Larsen; Mads Rehof; Sjúrður Skorheim,Programme,,planqc2026.txt
